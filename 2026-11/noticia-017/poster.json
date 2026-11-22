@@ -1,0 +1,10 @@
+{
+  "numero": "017",
+  "fecha": "23.11.2026",
+  "categoria": "Mal uso de la IA · Justicia",
+  "titular": "Un Gobierno cita ante un tribunal <em>una sentencia que no existe</em>",
+  "entradilla": "El Gobierno de Madhya Pradesh (India) redactó con herramientas de IA un escrito que citaba una sentencia del Supremo inventada. El Alto Tribunal lo calificó de «irresponsable».",
+  "problema": "Una gestoría pide a la IA un informe para un cliente. Cita un artículo o un plazo que no existe, nadie lo comprueba y sale firmado.",
+  "solucion": "La IA redacta; cada cita se contrasta con la fuente original y una persona revisa y firma. Lo que no se puede verificar, no sale.",
+  "fuente": "Bar & Bench, 19/11/2026 · sentencia del Alto Tribunal de Madhya Pradesh, 17/11/2026"
+}

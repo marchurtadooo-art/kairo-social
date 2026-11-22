@@ -1,0 +1,24 @@
+📡 KAIRO AI Informa · N.º 017
+
+Un Gobierno ha citado ante un tribunal una sentencia que nunca existió. La había sacado una herramienta de IA.
+
+Pasó en la India. En un caso por el despido de un policía, el Gobierno del estado de Madhya Pradesh presentó un escrito que citaba una sentencia del Tribunal Supremo, «State of Andhra Pradesh vs. S.S. Mohammad Nisar», para apoyar su postura. No existe: la referencia que daba corresponde a otro caso que no tiene nada que ver. En su sentencia del 17 de noviembre, el Alto Tribunal dijo que la parte había recurrido «a ciegas» a herramientas de IA para redactar, lo calificó de «irresponsable», avisó de que eso roza engañar al tribunal y pidió que, a partir de ahora, cada cita se verifique antes de firmarse.
+
+Por qué importa: la IA no se equivoca como una persona. Cuando no sabe algo, a menudo lo rellena con algo que suena perfecto: un nombre, una referencia, un número de artículo. Y el error no lo firma la IA, lo firma quien lo presenta.
+
+Esto no pasa solo en los juzgados. Un ejemplo cercano: una gestoría usa la IA para preparar un informe a un cliente sobre una deducción fiscal. El texto cita un artículo de la ley y un plazo con toda seguridad. El artículo dice otra cosa. Nadie lo comprueba porque «se lee bien», sale firmado y el cliente toma decisiones con él.
+
+Cómo se resuelve en la práctica, y así lo montamos en KAIRO:
+→ La IA trabaja sobre tus documentos y fuentes, no de memoria.
+→ Cada dato o cita lleva el enlace a su origen, para comprobarlo en segundos.
+→ Si algo no tiene fuente, se marca y no sale.
+→ Una persona revisa y firma lo que va a un cliente o a una administración.
+
+Usar IA para redactar ahorra horas. Firmar lo que no se ha comprobado sale caro.
+
+En tu empresa, ¿qué documentos salen hoy con ayuda de la IA y quién comprueba de verdad lo que dicen antes de enviarlos?
+
+Fuente: Bar & Bench, 19/11/2026, sobre la sentencia del Alto Tribunal de Madhya Pradesh (India) del 17/11/2026 (Piyush Mani Tiwari vs. State of Madhya Pradesh).
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #IAResponsable #Automatizacion #Empresas #Pymes #Mallorca
