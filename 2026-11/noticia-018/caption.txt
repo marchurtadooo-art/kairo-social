@@ -1,0 +1,24 @@
+📡 KAIRO AI Informa · N.º 018
+
+La IA ya ha entrado en la mayoría de empresas españolas. La formación para usarla, no.
+
+Según el Informe sobre Transformación Digital de InfoJobs, difundido el 19 de noviembre, el 61% de las empresas declara usar herramientas de IA en 2026, frente al 38% de 2025 y el 24% de 2024. Pero solo el 36% ha formado a sus empleados en su uso durante el último año. La brecha por tamaño es grande: forma a su plantilla el 64% de las empresas de 250 empleados o más, y solo el 22% de las microempresas. Además, el 45% aún no tiene una política definida sobre cómo usar la IA, y la privacidad y la seguridad de los datos es la principal preocupación para el 64%.
+
+Por qué importa: cuando la IA llega sin formación ni reglas, no desaparece. Cada persona la usa a su manera, con la herramienta que encuentra, y la empresa no sabe qué datos salen ni qué resultados se dan por buenos.
+
+Un ejemplo que vemos a menudo: en una asesoría, un empleado pega la nómina de un cliente en un chat gratuito para que se la resuma. Otro usa otra herramienta para redactar respuestas a Hacienda y nadie las revisa. Nadie lo hace con mala intención; simplemente nadie ha dicho cómo hacerlo.
+
+Cómo se resuelve en la práctica, y así lo hacemos en KAIRO:
+→ Unas reglas sencillas por escrito: qué herramientas se usan y qué datos no entran nunca.
+→ Formación corta sobre las tareas reales del equipo, no un curso genérico.
+→ Llevar la IA dentro de los procesos, con accesos controlados, en lugar de que cada uno copie y pegue por su cuenta.
+→ Una persona revisa lo que sale hacia el cliente.
+
+Usar IA ya es lo habitual. Saber usarla, y que toda la empresa la use igual, es lo que marca la diferencia.
+
+Si hoy preguntaras a tu equipo qué herramientas de IA usa y con qué datos, ¿sabrías qué te van a responder?
+
+Fuente: InfoJobs, «Informe sobre Transformación Digital» (nov. 2026), vía Inese (23/11/2026) y Demócrata (19/11/2026).
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Formacion #Automatizacion #Empresas #Pymes #Mallorca

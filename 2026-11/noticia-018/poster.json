@@ -1,0 +1,24 @@
+{
+  "numero": "018",
+  "fecha": "25.11.2026",
+  "categoria": "Formación · España",
+  "titular": "Mucha IA en la empresa, <em>poca formación</em>",
+  "hero": {
+    "valor": 36,
+    "sufijo": "%",
+    "texto": "de las empresas ha formado a su plantilla en IA en el último año"
+  },
+  "datos": [
+    {
+      "valor": "61%",
+      "texto": "declara usar herramientas de IA en 2026 (38% en 2025)"
+    },
+    {
+      "valor": "45%",
+      "texto": "aún no tiene una política definida sobre su uso"
+    }
+  ],
+  "problema": "En una asesoría cada empleado usa la IA a su manera. Alguien pega la nómina de un cliente en un chat gratuito y nadie sabe a dónde va.",
+  "solucion": "Reglas claras (qué herramientas y qué datos nunca entran), formación con tareas reales y la IA dentro de los procesos, con accesos controlados.",
+  "fuente": "InfoJobs, Informe sobre Transformación Digital · vía Inese, 23/11/2026"
+}
