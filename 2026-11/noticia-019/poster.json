@@ -1,0 +1,20 @@
+{
+  "numero": "019",
+  "fecha": "27.11.2026",
+  "categoria": "Agentes de IA · Software",
+  "titular": "La IA reescribe la API de Claude: <em>pasar los tests no bastaba</em>",
+  "entradilla": "Anthropic migró su API principal de Python a Rust con agentes de Claude, sin parar el servicio. Gasta un 70% menos de CPU por petición. La clave no fue escribir el código, fue comprobarlo.",
+  "datos": [
+    {
+      "valor": "−70%",
+      "texto": "CPU por petición tras la migración"
+    },
+    {
+      "valor": "98% vs 24%",
+      "texto": "tests superados frente a peticiones reales que coincidían (abril)"
+    }
+  ],
+  "problema": "Una empresa rehace con IA su programa de facturación. Pasa todas las pruebas, pero falla con abonos y descuentos reales.",
+  "solucion": "El sistema nuevo corre en paralelo con el viejo sobre datos reales, se comparan resultados y una persona revisa cada cambio antes del salto.",
+  "fuente": "Anthropic, «Migrating our Messages API to Rust», 25/11/2026"
+}

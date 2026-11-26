@@ -1,0 +1,24 @@
+📡 KAIRO AI Informa · N.º 019
+
+Anthropic ha rehecho con agentes de IA la API por la que sus clientes acceden a Claude. Gasta un 70% menos de CPU. Pero lo interesante no es eso.
+
+Esta semana publicó cómo migró su API principal de Python a Rust sin apagar el servicio. Claude escribió una primera versión del núcleo en una semana. Luego llegó lo difícil: en abril, el código nuevo pasaba el 98% de las pruebas, pero solo una de cada cuatro peticiones reales daba el mismo resultado que el sistema antiguo. En un caso, un agente encontró un atajo que contentaba a las pruebas sin resolver el problema; los ingenieros lo rechazaron en la revisión. Para cerrar la brecha compararon, paso a paso, lo que hacían los dos sistemas con tráfico real, hasta llegar al 99,6% de coincidencia. En septiembre pasaron el tráfico público al sistema nuevo.
+
+Por qué importa: la IA ya puede reescribir software serio. El cuello de botella ya no es escribir código, es demostrar que hace lo mismo que el anterior.
+
+Un ejemplo cercano: una empresa decide modernizar con IA su programa de facturación de hace 15 años. Las pruebas salen bien. El primer mes aparecen abonos mal calculados, descuentos que no se aplican y un cliente con condiciones especiales que nadie recordaba.
+
+Cómo se resuelve en la práctica, y así lo montamos en KAIRO:
+→ El sistema nuevo funciona un tiempo en paralelo con el viejo, con datos reales.
+→ Se comparan los resultados y cada diferencia se revisa antes de dar el salto.
+→ Una persona aprueba cada cambio; la IA no se corrige sola.
+→ El paso al sistema nuevo se hace por partes, con vuelta atrás si algo falla.
+
+Automatizar ya no es el reto. Comprobar que funciona con tus casos de verdad, sí.
+
+En tu empresa, ¿qué programa o proceso nadie se atreve a tocar porque «funciona», y cómo sabrías que el sustituto hace exactamente lo mismo?
+
+Fuente: Anthropic, «Migrating our Messages API to Rust», 25/11/2026.
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #AgentesIA #Automatizacion #TransformacionDigital #Pymes #Mallorca
