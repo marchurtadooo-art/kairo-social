@@ -1,6 +1,6 @@
 📡 KAIRO AI Informa · N.º 020
 
-Cada vez más empresas usan IA. La mitad no sabe qué está haciendo con ella.
+Cada vez más empresas usan IA. La mitad no supervisa en absoluto cómo la usa.
 
 La Cámara de Comercio británica (British Chambers of Commerce), junto a TCS, publicó el 24 de noviembre una encuesta a más de 1.300 empresas, la mayoría pymes. El 72% ya usa IA, frente al 54% de marzo. Pero el 50% dice que no supervisa en absoluto cómo la usa, y solo el 39% lo hace de forma activa. Entre las que la usan, el 48% lo hace de forma puntual y solo el 19% la tiene integrada en sus procesos. El 69% tira de herramientas genéricas; solo el 12% ha montado soluciones a medida.
 
