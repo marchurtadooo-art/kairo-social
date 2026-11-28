@@ -1,0 +1,24 @@
+{
+  "numero": "020",
+  "fecha": "29.11.2026",
+  "categoria": "Empresa · Reino Unido",
+  "titular": "Más empresas con IA, <em>pocas la vigilan</em>",
+  "hero": {
+    "valor": 50,
+    "sufijo": "%",
+    "texto": "de las empresas dice que no supervisa en absoluto su uso de la IA"
+  },
+  "datos": [
+    {
+      "valor": "72%",
+      "texto": "ya usa IA (54% en marzo)"
+    },
+    {
+      "valor": "19%",
+      "texto": "de las que la usan la tiene integrada en sus procesos"
+    }
+  ],
+  "problema": "Una gestoría paga tres herramientas de IA y cada uno las usa a su aire. A fin de año nadie sabe si compensan.",
+  "solucion": "Meter la IA en los procesos que más horas consumen y registrar qué hace, cuánto tarda y cuánto cuesta.",
+  "fuente": "British Chambers of Commerce y TCS · más de 1.300 empresas · 24/11/2026"
+}

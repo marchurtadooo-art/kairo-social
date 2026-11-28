@@ -1,0 +1,24 @@
+📡 KAIRO AI Informa · N.º 020
+
+Cada vez más empresas usan IA. La mitad no sabe qué está haciendo con ella.
+
+La Cámara de Comercio británica (British Chambers of Commerce), junto a TCS, publicó el 24 de noviembre una encuesta a más de 1.300 empresas, la mayoría pymes. El 72% ya usa IA, frente al 54% de marzo. Pero el 50% dice que no supervisa en absoluto cómo la usa, y solo el 39% lo hace de forma activa. Entre las que la usan, el 48% lo hace de forma puntual y solo el 19% la tiene integrada en sus procesos. El 69% tira de herramientas genéricas; solo el 12% ha montado soluciones a medida.
+
+Por qué importa: el dato es de Reino Unido, pero el patrón se repite en cualquier pyme. Contratar una herramienta de IA es fácil. Saber si ahorra tiempo, qué datos toca y cuánto cuesta de verdad, no tanto. Sin medirlo, no hay forma de saber si compensa ni de mejorarla.
+
+Un ejemplo que vemos a menudo: una gestoría paga tres herramientas de IA. Una persona la usa para resumir correos, otra para redactar escritos, otra casi nunca. A fin de año se renuevan las licencias sin que nadie sepa qué tareas se han ahorrado ni qué información de clientes ha pasado por ellas.
+
+Cómo se resuelve en la práctica, y así lo hacemos en KAIRO:
+→ Medir antes cuánto tarda cada proceso: sin punto de partida no hay comparación.
+→ Elegir los dos o tres que más horas consumen y meter la IA dentro del proceso, no al lado.
+→ Registrar qué hace en cada paso, cuánto tarda y cuánto cuesta.
+→ Revisar los números cada mes y quitar lo que no aporta.
+
+La IA ya no es lo difícil de conseguir. Lo difícil es saber si está trabajando para ti.
+
+Si mañana tuvieras que justificar lo que pagas en IA, ¿con qué datos lo harías?
+
+Fuente: British Chambers of Commerce, «Business AI adoption rises but deeper use lags» (24/11/2026), encuesta con TCS a más de 1.300 empresas británicas.
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Automatizacion #Pymes #TransformacionDigital #Empresas #Mallorca
