@@ -1,0 +1,20 @@
+{
+  "numero": "021",
+  "fecha": "01.12.2026",
+  "categoria": "Datos · Privacidad",
+  "titular": "Una empresa de IA en quiebra quiere <em>vender los chats</em> de sus usuarios",
+  "entradilla": "Character.AI, en concurso de acreedores en EE. UU., pone a la venta sus activos, chats incluidos. 42 fiscales generales estatales se oponen.",
+  "datos": [
+    {
+      "valor": "+21 M",
+      "texto": "cuentas de EE. UU. con historiales de chat en juego"
+    },
+    {
+      "valor": "+2,1 M",
+      "texto": "de esas cuentas, registradas a menores"
+    }
+  ],
+  "problema": "Una clínica resume informes de pacientes con una IA gratuita. Si ese proveedor quiebra o lo compran, los datos se van con él.",
+  "solucion": "Saber qué herramienta ve qué datos, contratar sin retención ni entrenamiento y que lo sensible no salga de sistemas que controlas.",
+  "fuente": "Gizmodo, 25/11/2026 · WCTI (fiscal general de Carolina del Norte), 30/11/2026"
+}

@@ -1,0 +1,26 @@
+📡 KAIRO AI Informa · N.º 021
+
+Una empresa de IA ha quebrado. Entre lo que quiere vender para pagar deudas están las conversaciones de sus usuarios.
+
+Character.AI, la plataforma de chatbots con personajes, está en concurso de acreedores en Estados Unidos desde octubre. Sus activos salen a subasta en diciembre, y entre ellos están los historiales de chat de más de 21 millones de cuentas de EE. UU., más de 2,1 millones registradas a menores. Hay conversaciones en las que la gente contó problemas de salud mental o médicos.
+
+42 fiscales generales de estados de EE. UU. se han opuesto ante el tribunal de quiebras. Piden que la venta respete lo que la empresa prometió cuando recogió esos datos. El fiscal de California exige, como mínimo, que deje fuera los chats de menores y los datos sensibles.
+
+Por qué importa: cuando escribes en una herramienta de IA, esa conversación se guarda en algún sitio. Si la empresa quiebra o la compra otra, los datos pueden cambiar de manos con todo lo demás.
+
+Un ejemplo cercano: en una clínica, una gestoría o un despacho, alguien pega informes de clientes en una IA gratuita para resumirlos más rápido. Nadie lo ha decidido, nadie sabe qué condiciones aceptó y nadie podría decir hoy dónde están esos textos.
+
+Cómo se resuelve en la práctica, y así lo montamos en KAIRO:
+→ Inventario: qué herramientas de IA se usan y qué datos ve cada una.
+→ Cuentas de empresa con contrato que excluya guardar o entrenar con tus datos, y opción de borrarlos.
+→ Lo sensible (salud, nóminas, datos de clientes) se procesa en sistemas que controlas.
+→ Una norma clara para el equipo: qué se puede pegar en una IA y qué no.
+
+La IA ahorra horas. Lo que le das para trabajar también es un activo, y conviene saber dónde acaba.
+
+En tu empresa, si mañana quebrara la herramienta de IA que más usáis, ¿sabrías qué información vuestra tiene guardada?
+
+Fuente: Gizmodo, 25/11/2026; WCTI (fiscal general de Carolina del Norte), 30/11/2026.
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #ProteccionDeDatos #Privacidad #Ciberseguridad #Pymes #Mallorca
