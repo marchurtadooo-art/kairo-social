@@ -1,0 +1,24 @@
+{
+  "numero": "022",
+  "fecha": "03.12.2026",
+  "categoria": "Compras · Gartner",
+  "titular": "La IA ahorra tiempo en compras, <em>no tanto dinero</em>",
+  "hero": {
+    "valor": 23,
+    "sufijo": "%",
+    "texto": "de los directores de compras ve un valor muy alto de la IA en costes"
+  },
+  "datos": [
+    {
+      "valor": "34%",
+      "texto": "lo ve en productividad y rapidez del equipo"
+    },
+    {
+      "valor": "18%",
+      "texto": "ha fijado cuándo la IA actúa sola y cuándo aprueba una persona"
+    }
+  ],
+  "problema": "Una distribuidora usa IA para leer ofertas de proveedores. Va más rápido, pero compra igual: nadie escribió qué desvío de precio se acepta.",
+  "solucion": "Escribir las reglas de compra, fijar qué decide la IA y qué aprueba una persona, y medir el ahorro real.",
+  "fuente": "Gartner · 213 directores de compras · DC Velocity, 01/12/2026"
+}

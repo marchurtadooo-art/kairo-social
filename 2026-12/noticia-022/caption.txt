@@ -1,0 +1,26 @@
+📡 KAIRO AI Informa · N.º 022
+
+La IA ya hace más rápido el trabajo de compras. Lo que todavía no consigue, en la mayoría de empresas, es que se compre más barato.
+
+Gartner publicó el 1 de diciembre una encuesta a 213 directores de compras de Norteamérica, Europa occidental y Asia-Pacífico, todos en empresas de más de 500 millones de dólares de facturación. Solo el 23% ve un valor muy alto de la IA en costes y resultados comerciales, frente al 34% que lo ve en productividad y rapidez del equipo.
+
+Lo interesante es por qué. Según Gartner, el grado de preparación interna explica el 65% de la diferencia de valor entre unas empresas y otras. Los equipos preparados tienen casi tres veces más probabilidades de sacar mucho valor de la IA (36% frente a 13%). Y preparación aquí no significa más tecnología: significa procesos rediseñados (solo el 23% lo ha hecho del todo), roles adaptados (23%) y reglas claras sobre cuándo la IA puede actuar sola y cuándo necesita la aprobación de una persona (18%).
+
+Por qué importa: el estudio es de grandes empresas, pero la lección vale para cualquier pyme. Si la IA se pone encima de un proceso que nadie ha escrito, hace lo mismo de siempre, solo que más deprisa.
+
+Un ejemplo: una distribuidora de hostelería usa IA para leer las ofertas y facturas de sus proveedores. Ahorra horas de tecleo, pero sigue comprando igual, porque nadie ha dejado por escrito qué desvío de precio se acepta, cuándo toca pedir otra oferta o qué proveedor tiene preferencia.
+
+Cómo se resuelve en la práctica, y así lo hacemos en KAIRO:
+→ Escribir las reglas de decisión que hoy están en la cabeza de una persona.
+→ Rediseñar el flujo para que la IA aplique esas reglas, no solo lea documentos.
+→ Fijar qué decide sola (lo rutinario) y qué pasa por una persona (lo que se sale de lo normal).
+→ Medir el ahorro en euros y el tiempo liberado, y usar ese tiempo en negociar mejor.
+
+La herramienta llega en una tarde. Las reglas que la hacen rentable, no.
+
+Si mañana una IA tuviera que hacer las compras de tu empresa, ¿qué criterios tendría que leer y dónde están escritos hoy?
+
+Fuente: Gartner, encuesta a 213 directores de compras (marzo–abril de 2026), publicada el 01/12/2026; recogida por DC Velocity (01/12/2026).
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Automatizacion #Compras #Pymes #Empresas #Mallorca
