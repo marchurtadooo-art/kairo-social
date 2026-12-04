@@ -1,0 +1,14 @@
+{
+  "numero": "023",
+  "fecha": "05.12.2026",
+  "categoria": "Seguridad · Microsoft",
+  "titular": "Un email sin abrir bastaba para que <em>Copilot filtrara datos</em>",
+  "entradilla": "Cato AI Labs halló tres ataques sin clic en Microsoft 365 Copilot. Microsoft ya los ha corregido y no consta que se usaran.",
+  "datos": [
+    {"valor": "3", "texto": "vías para sacar datos del correo interno sin que nadie haga clic"},
+    {"valor": "0", "texto": "acciones del usuario: bastaba una pregunta normal a Copilot"}
+  ],
+  "problema": "Una gestoría deja que su asistente de IA lea todo el correo. Llega un email de fuera con órdenes ocultas y, al pedir un resumen, el asistente obedece al extraño.",
+  "solucion": "Dar a la IA solo el acceso que necesita, separar lo que lee de fuera de lo que puede hacer, y registrar cada acción para revisarla.",
+  "fuente": "Cato AI Labs · SC Media y BleepingComputer, 03/12/2026"
+}

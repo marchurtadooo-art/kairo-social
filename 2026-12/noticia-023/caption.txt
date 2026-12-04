@@ -1,0 +1,26 @@
+📡 KAIRO AI Informa · N.º 023
+
+Un email que nadie llegó a abrir bastaba para que el asistente de IA de Microsoft 365 sacara datos del correo interno de una empresa.
+
+Los investigadores de Cato AI Labs han descrito tres ataques "sin clic" contra Microsoft 365 Copilot, a los que llaman ReLeak. El atacante enviaba un correo con instrucciones escondidas. Cuando un empleado hacía a Copilot una pregunta normal, el asistente leía ese correo, obedecía las órdenes y enviaba información confidencial fuera por tres vías: dentro de direcciones de imágenes, en enlaces guardados en OneDrive o SharePoint, o saltándose las restricciones para mandarla a un servidor del atacante.
+
+Lo importante: Cato avisó a Microsoft en verano, Microsoft lo corrigió con parches entre septiembre y noviembre, y no consta que se usara en ataques reales. No es motivo de pánico, es un aviso.
+
+Por qué importa: un asistente que lee todo lo que entra y además puede actuar no distingue bien entre lo que pide su usuario y lo que ordena un texto de fuera. Este fallo está parcheado; el patrón seguirá ahí.
+
+Un ejemplo: una gestoría conecta su asistente de IA a todo el correo para resumir consultas de clientes. Un email de un desconocido trae órdenes ocultas. Al pedir el resumen de la mañana, el asistente obedece también al extraño, con DNI, nóminas y cuentas al alcance.
+
+Cómo se resuelve en la práctica, y así lo trabajamos en KAIRO:
+→ Dar a la IA solo el acceso que su tarea necesita, no todo el buzón ni todas las carpetas.
+→ Separar lo que llega de fuera (correos, webs, adjuntos) de lo que la IA puede hacer: enviar, guardar o compartir.
+→ Pedir confirmación de una persona antes de cualquier acción que saque datos.
+→ Registrar cada acción del asistente para revisarla.
+
+La IA en el correo ahorra horas. Pero cada permiso que le das también lo puede aprovechar quien te escribe.
+
+Si mañana un desconocido pudiera dar órdenes a tu asistente de IA, ¿qué podría hacer con los permisos que tiene hoy?
+
+Fuente: Cato AI Labs, vía SC Media y BleepingComputer, 03/12/2026.
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Ciberseguridad #Microsoft365 #Automatizacion #Pymes #Mallorca
