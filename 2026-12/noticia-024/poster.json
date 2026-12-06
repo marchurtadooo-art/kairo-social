@@ -1,0 +1,24 @@
+{
+  "numero": "024",
+  "fecha": "07.12.2026",
+  "categoria": "Atención al cliente · Estudio",
+  "titular": "Lo que sabe tu equipo <em>no está escrito</em> en ningún sitio",
+  "hero": {
+    "valor": 55,
+    "sufijo": "%",
+    "texto": "dice que ese conocimiento se queda en personas, notas, correos o chats"
+  },
+  "datos": [
+    {
+      "valor": "49%",
+      "texto": "necesita a menudo algo que no está en los procedimientos para resolver"
+    },
+    {
+      "valor": "17%",
+      "texto": "recoge lo aprendido en cada excepción mientras se trabaja"
+    }
+  ],
+  "problema": "Una aseguradora pone un asistente con su manual. Los casos raros los resolvía Ana de memoria; el asistente no los sabe y los escala.",
+  "solucion": "Recoger cada caso resuelto en una base viva que lean equipo y asistente, revisarla cada semana y medir cuántos casos se cierran a la primera.",
+  "fuente": "HFS Research y Firstsource · 101 directivos · PR Newswire, 03/12/2026"
+}

@@ -1,0 +1,31 @@
+📡 KAIRO AI Informa · N.º 024
+
+Las empresas ponen agentes de IA a atender clientes más rápido de lo que escriben lo que saben.
+
+Un estudio de HFS Research y Firstsource, publicado el 3 de diciembre, preguntó a 101 directivos de atención al cliente de empresas de más de 250 empleados:
+→ El 49% dice que resolver una incidencia exige a menudo saber algo que no está en los procedimientos.
+→ El 55% reconoce que ese conocimiento se queda en las personas o enterrado en notas, correos y chats.
+→ Solo el 17% recoge lo que se aprende de cada excepción mientras se trabaja.
+→ La confianza alta en que ese contexto está accesible cae del 46% cuando lo usa un empleado al 16% cuando actúa un agente de IA.
+
+Por qué importa: una IA solo sabe lo que le das. Si le das el manual, sabrá el manual.
+
+Un ejemplo. Una correduría de seguros pone un asistente con sus condiciones generales. Pero el siniestro con dos pólizas cruzadas, o el cliente que siempre llama por la misma excepción, los resolvía Ana de memoria. El asistente no lo sabe: escala el caso, contesta a medias o el cliente tiene que volver a llamar.
+
+Cómo se resuelve, sin magia:
+1. Cada caso resuelto deja una nota breve y estructurada: qué pasó, qué se hizo y por qué.
+2. Esas notas van a una base de conocimiento viva que consultan tanto el equipo como el asistente.
+3. Una persona la revisa cada semana y retira lo que ya no vale.
+4. Se mide cuántos casos se cierran a la primera y cuántos se escalan.
+
+En KAIRO empezamos por ahí: antes de automatizar la atención, sacamos de las cabezas y de los correos lo que hace que funcione. Si no se puede escribir, todavía no se puede automatizar.
+
+Ojo: es un estudio pequeño y lo firma una empresa que vende estos servicios. Es una señal, no una verdad absoluta.
+
+Y en tu empresa: ¿qué pasaría con tus clientes si mañana faltara la persona que "se lo sabe todo"?
+
+Fuente: HFS Research y Firstsource, encuesta a 101 directivos de atención al cliente (PR Newswire, 03/12/2026).
+
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #AtencionAlCliente #Automatizacion #GestionDelConocimiento #Pymes #Mallorca
