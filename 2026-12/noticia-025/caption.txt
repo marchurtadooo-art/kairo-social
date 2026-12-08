@@ -1,0 +1,24 @@
+📡 KAIRO AI Informa · N.º 025
+
+Pipedream, una plataforma que conecta agentes de IA y automatizaciones con más de 3.000 aplicaciones, lleva días apagada tras un ataque.
+
+Según sus propias actualizaciones, el 2 de diciembre un atacante entró en su entorno de desarrollo y copió parte de su código. El 3 de diciembre aprovechó un fallo en el sistema de invitaciones, se coló en un número limitado de espacios de trabajo de clientes y se llevó claves de acceso fijas (claves que no caducan). Perplexity detectó esa noche el uso malicioso de las claves y avisó. El 4 de diciembre Pipedream apagó el servicio entero y lo está recuperando por fases. Perplexity desactivó sus conectores con Pipedream como precaución y dice no tener indicios de que se vieran afectados los accesos por OAuth.
+
+Por qué importa: estas plataformas son el centro de muchas automatizaciones. Guardan juntas las llaves de todo lo demás.
+
+Un ejemplo que vemos a menudo: una gestoría conecta facturas, CRM, correo y avisos a una sola plataforma, con claves de administrador que nunca caducan. Si la plataforma cae en un ataque, esas claves abren todos sus programas. Y si se apaga varios días, se paran todos los procesos a la vez y nadie recuerda cómo hacerlos a mano.
+
+Cómo se resuelve en la práctica, y así lo montamos en KAIRO:
+→ Un inventario de cada conexión: qué programa, qué clave y quién responde.
+→ Accesos con permisos mínimos y que caducan, en vez de claves de administrador permanentes.
+→ Un plan para cambiar todas las claves en horas, no en semanas.
+→ Alertas ante usos raros y una alternativa manual para los procesos críticos.
+
+Automatizar sigue siendo el camino. Lo que no puede ser es que una sola pieza tenga las llaves de toda la empresa.
+
+Si mañana tu plataforma de automatización avisara de un robo de claves, ¿sabrías qué tienes conectado y cuánto tardarías en cambiarlo todo?
+
+Fuente: actualizaciones de Pipedream y declaración de Perplexity (4–6/12/2026), recogidas por StepSecurity (06/12/2026) y CybelAngel (07/12/2026).
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #Ciberseguridad #Automatizacion #InteligenciaArtificial #Empresas #Mallorca

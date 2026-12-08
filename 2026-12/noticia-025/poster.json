@@ -1,0 +1,20 @@
+{
+  "numero": "025",
+  "fecha": "09.12.2026",
+  "categoria": "Seguridad · Automatización",
+  "titular": "Hackean Pipedream y <em>roban claves</em> de sus clientes",
+  "entradilla": "La plataforma que conecta agentes de IA con más de 3.000 apps apagó su servicio el 4 de diciembre.",
+  "datos": [
+    {
+      "valor": "2",
+      "texto": "intrusiones: código el 2/12 y claves de clientes el 3/12"
+    },
+    {
+      "valor": "4/12",
+      "texto": "Pipedream apaga su servicio entero"
+    }
+  ],
+  "problema": "Una gestoría conecta facturas, CRM y avisos a una sola plataforma con claves que no caducan. Si la hackean, esas claves lo abren todo.",
+  "solucion": "Inventario de conexiones, claves con permisos mínimos y caducidad, y un plan para cambiarlas en horas.",
+  "fuente": "Pipedream y Perplexity · StepSecurity (06/12/2026) y CybelAngel (07/12/2026)"
+}
