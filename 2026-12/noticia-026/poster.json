@@ -1,0 +1,24 @@
+{
+  "numero": "026",
+  "fecha": "11.12.2026",
+  "categoria": "Clientes · Estudio",
+  "titular": "Tus clientes ya preguntan a la IA. <em>¿Sale tu empresa?</em>",
+  "hero": {
+    "valor": 86,
+    "sufijo": "%",
+    "texto": "de las pymes sabe que sus clientes ya usan la IA para buscar y comparar empresas"
+  },
+  "datos": [
+    {
+      "valor": "<20%",
+      "texto": "dice que aparece siempre en las respuestas de la IA"
+    },
+    {
+      "valor": "64%",
+      "texto": "de las que lo comprobaron sale solo a veces o nunca"
+    }
+  ],
+  "problema": "Alguien pide a ChatGPT un hotel familiar con parking en Palma. El tuyo lo tiene, pero la web no lo dice claro y la ficha de Google da otro horario.",
+  "solucion": "Los mismos datos en web, ficha de Google y directorios, y un sistema que pregunte cada semana a las IA qué dicen de ti y avise si desapareces.",
+  "fuente": "WSI, 2026 AI Business Insights Report · nota de prensa 09/12/2026"
+}
