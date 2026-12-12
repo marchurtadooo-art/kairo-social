@@ -1,0 +1,25 @@
+📡 KAIRO AI Informa · N.º 027
+
+Google acaba de lanzar una IA que transcribe hasta 8 horas de audio en una sola petición.
+
+Se llama Gemini Transcribe 1 y salió el 10 de diciembre. Según Google, trabaja en 93 idiomas, separa hasta 8 voces en grabaciones de menos de 15 minutos, marca el momento exacto de cada palabra y deja enseñarle hasta 1.000 términos propios: nombres de clientes, productos, siglas del sector. Llega con una versión Live pensada para llamadas en tiempo real, incluso con el audio comprimido de una línea telefónica.
+
+Por qué importa: pasar a texto lo que se habla ya no es lo difícil ni lo caro. Lo difícil es qué hace la empresa con ese texto.
+
+Un ejemplo que vemos a menudo: en una gestoría, el cliente llama para explicar un cambio en su nómina o una factura que no cuadra. Lo que dice acaba en un pósit o en la memoria de quien cogió el teléfono. Si esa persona está de vacaciones, nadie sabe qué se le prometió. Y el cliente vuelve a llamar.
+
+Cómo se resuelve en la práctica:
+→ Se graba solo con aviso y consentimiento, como exige la ley de protección de datos.
+→ La llamada se transcribe y se resume en tres líneas: qué pide, qué se acordó y para cuándo.
+→ La tarea queda en la ficha del cliente, con responsable y fecha.
+→ Los datos personales se protegen antes de pasar por cualquier IA externa, y una persona revisa lo que sale.
+
+En KAIRO montamos estos flujos sobre las herramientas que la empresa ya usa. Empezamos midiendo cuántas llamadas y reuniones se pierden hoy, y cuánto tiempo se va en apuntarlas.
+
+¿Cuánto de lo que se habla en tu empresa queda escrito en algún sitio? ¿Y cuánto se pierde cuando la persona que lo escuchó no está?
+
+Fuente: Google, blog oficial (10/12/2026).
+
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Automatizacion #Pymes #Mallorca #Gestorias

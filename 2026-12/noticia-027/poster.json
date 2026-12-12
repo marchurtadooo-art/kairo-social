@@ -1,0 +1,14 @@
+{
+  "numero": "027",
+  "fecha": "13.12.2026",
+  "categoria": "Lanzamiento · Voz",
+  "titular": "Google lanza una IA que transcribe <em>8 horas de audio</em> de una vez",
+  "entradilla": "Gemini Transcribe 1 llegó el 10 de diciembre: separa hasta 8 voces y admite el vocabulario propio de cada sector. Su versión Live transcribe llamadas en tiempo real.",
+  "datos": [
+    {"valor": "93", "texto": "idiomas en la versión para audio grabado"},
+    {"valor": "1.000", "texto": "términos propios (nombres, productos, siglas) que se le pueden enseñar en cada petición"}
+  ],
+  "problema": "En una gestoría, lo que un cliente explica por teléfono acaba en un pósit o en la memoria de quien atendió. Si esa persona falta, nadie sabe qué se le prometió.",
+  "solucion": "Grabar con aviso y consentimiento, transcribir, resumir y dejar la tarea en la ficha del cliente. Con los datos protegidos y una persona que revisa.",
+  "fuente": "Google, blog oficial · 10/12/2026"
+}
