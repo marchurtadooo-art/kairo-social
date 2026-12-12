@@ -9,7 +9,7 @@ Por qué importa: pasar a texto lo que se habla ya no es lo difícil ni lo caro.
 Un ejemplo que vemos a menudo: en una gestoría, el cliente llama para explicar un cambio en su nómina o una factura que no cuadra. Lo que dice acaba en un pósit o en la memoria de quien cogió el teléfono. Si esa persona está de vacaciones, nadie sabe qué se le prometió. Y el cliente vuelve a llamar.
 
 Cómo se resuelve en la práctica:
-→ Se graba solo con aviso y consentimiento, como exige la ley de protección de datos.
+→ Se graba solo avisando antes a quien llama, como pide la normativa de protección de datos.
 → La llamada se transcribe y se resume en tres líneas: qué pide, qué se acordó y para cuándo.
 → La tarea queda en la ficha del cliente, con responsable y fecha.
 → Los datos personales se protegen antes de pasar por cualquier IA externa, y una persona revisa lo que sale.
