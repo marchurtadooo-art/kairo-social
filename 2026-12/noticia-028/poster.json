@@ -1,0 +1,24 @@
+{
+  "numero": "028",
+  "fecha": "15.12.2026",
+  "categoria": "Trabajo · OCDE",
+  "titular": "La mayoría ya usa la IA. <em>Pocos trabajan con ella</em>",
+  "hero": {
+    "valor": 6,
+    "sufijo": "%",
+    "texto": "de los adultos de la OCDE usa la IA a diario en su trabajo"
+  },
+  "datos": [
+    {
+      "valor": "60–75%",
+      "texto": "de los adultos dice usarla, en la mayoría de países de la OCDE"
+    },
+    {
+      "valor": "20%",
+      "texto": "de quienes trabajan la usa en sus tareas principales"
+    }
+  ],
+  "problema": "En una gestoría, cada empleado pega facturas en ChatGPT a su manera, con datos de clientes, y luego teclea el resultado en contabilidad.",
+  "solucion": "Elegir un proceso, conectar la IA al programa que ya usáis con los datos protegidos y revisión humana, y medir las horas antes y después.",
+  "fuente": "OCDE, «AI adoption is widespread but still shallow» · 11/12/2026"
+}

@@ -1,0 +1,30 @@
+📡 KAIRO AI Informa · N.º 028
+
+En la mayoría de países ricos, la mayor parte de los adultos ya usa la IA. Muy pocos trabajan con ella de verdad. Esa es la conclusión del nuevo informe de la OCDE, publicado el 11 de diciembre.
+
+La encuesta, hecha por Ipsos y cofinanciada por Google, preguntó a 71.652 adultos de 62 países entre febrero y julio de 2026:
+→ En la mayoría de países de la OCDE, entre el 60% y el 75% de los adultos dice usar la IA.
+→ Solo el 6% de los adultos la usa a diario en su trabajo.
+→ Solo el 20% de quienes trabajan la usa para sus tareas principales.
+→ En los países ricos, la desconfianza (sobre todo por la privacidad de los datos) es el freno más citado para usarla a fondo.
+
+El título del informe lo resume: la adopción es amplia, pero todavía superficial.
+
+Por qué importa: probar ChatGPT para redactar un correo no cambia cómo trabaja una empresa. Lo que ahorra horas es que la IA esté dentro del proceso, no al lado.
+
+Un ejemplo. En una gestoría, cada empleado usa ChatGPT a su manera: uno pega facturas para sacar los datos, otro resume correos de clientes. Nadie sabe qué datos salen de la oficina, cada uno obtiene resultados distintos y, al final, alguien vuelve a teclearlo todo en el programa de contabilidad. Hay IA, pero el trabajo sigue igual.
+
+Cómo se resuelve, sin magia:
+1. Elegir un proceso concreto que se repita cada día, como la entrada de facturas.
+2. Conectar la IA al programa que ya usáis, con los datos de clientes protegidos y una persona que revisa antes de dar nada por bueno.
+3. Medir cuántas horas lleva hoy y cuántas después. Si no baja, se corrige o se para.
+
+En KAIRO empezamos siempre por ese primer proceso y esa medición. Pasar de «usamos la IA» a «trabajamos con ella» es más orden que tecnología.
+
+Y en tu empresa: ¿la IA está dentro de algún proceso, o depende de que cada persona se acuerde de usarla a su manera?
+
+Fuente: OCDE, «AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI», 11/12/2026.
+
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Automatizacion #Pymes #Productividad #Gestorias #Mallorca
