@@ -1,0 +1,25 @@
+📡 KAIRO AI Informa · N.º 029
+
+ChatGPT ya puede manejar tu ordenador mientras le hablas.
+
+OpenAI lanzó Skydive el 14 de diciembre. Ve la pantalla en directo, hace clic, escribe y salta de un programa a otro, por voz o por texto. Según OpenAI, en la prueba OSWorld 2.1 tarda unos 2 minutos por tarea, frente a 11 con su modo anterior, y con una precisión similar. Antes de enviar un mensaje o borrar archivos, se para y pide confirmación. De momento funciona en Mac; los usuarios Pro de la UE aún no lo tienen, y el plan Business Premium sí.
+
+Por qué importa: hasta ahora, para automatizar una tarea hacía falta que los programas se hablaran entre sí. Con esto, una IA puede trabajar también sobre los que no tienen esa conexión: el portal de la Administración, el programa antiguo, la web del proveedor.
+
+Un ejemplo que vemos a menudo: en una gestoría, alguien pasa cada día datos de un portal oficial al programa de nóminas. Copiar, pegar, comprobar. Un agente así puede hacerlo en minutos. Y también puede equivocarse de cliente o de casilla sin que nadie lo vea hasta que llega el requerimiento.
+
+Cómo se resuelve en la práctica:
+→ Primero, conectar los programas directamente cuando existe la vía. Es más estable y deja rastro.
+→ El agente que maneja la pantalla, solo donde no hay otra opción.
+→ Con permisos limitados: qué programas toca y qué no.
+→ Con los datos personales protegidos y una persona que valida antes de dar nada por bueno.
+
+En KAIRO empezamos midiendo cuánto tiempo se va hoy en copiar datos entre programas, y desde ahí decidimos qué se conecta, qué se automatiza y qué se queda en manos de una persona.
+
+Si mañana una IA pudiera hacer clic por tu equipo, ¿en qué programa le dejarías entrar? ¿Y en cuál no?
+
+Fuente: OpenAI, anuncio oficial «Meet Skydive» (14/12/2026).
+
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Automatizacion #AgentesIA #Pymes #Mallorca #Gestorias

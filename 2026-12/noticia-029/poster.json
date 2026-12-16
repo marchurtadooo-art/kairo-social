@@ -1,0 +1,20 @@
+{
+  "numero": "029",
+  "fecha": "17.12.2026",
+  "categoria": "Lanzamiento · Agentes",
+  "titular": "ChatGPT ya <em>maneja tu ordenador</em> en tiempo real",
+  "entradilla": "OpenAI lanzó Skydive el 14 de diciembre: ve la pantalla en directo, hace clic, escribe y salta entre programas. Pide confirmación antes de enviar mensajes o borrar archivos.",
+  "datos": [
+    {
+      "valor": "11 → 2 min",
+      "texto": "por tarea en la prueba OSWorld 2.1, frente al modo anterior, con precisión similar"
+    },
+    {
+      "valor": "17×",
+      "texto": "más rápido en reaccionar a lo que ve en pantalla, según OpenAI"
+    }
+  ],
+  "problema": "En una gestoría, alguien copia cada día datos de un portal oficial al programa de nóminas. Un agente puede hacerlo, y también equivocarse de cliente sin que nadie lo vea.",
+  "solucion": "Conectar los programas directamente cuando se puede. El agente, solo donde no hay otra vía: con permisos limitados y una persona que valida.",
+  "fuente": "OpenAI, anuncio oficial · 14/12/2026"
+}
