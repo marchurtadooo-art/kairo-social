@@ -1,0 +1,24 @@
+{
+  "numero": "030",
+  "fecha": "19.12.2026",
+  "categoria": "Empresa · Estudio Bain",
+  "titular": "Usan la IA para ahorrar. <em>Pocos lo consiguen</em>",
+  "hero": {
+    "valor": 19,
+    "sufijo": "%",
+    "texto": "de las grandes empresas ve un valor significativo en eficiencia y costes"
+  },
+  "datos": [
+    {
+      "valor": "60%",
+      "texto": "tiene la eficiencia y el ahorro como objetivo principal de la IA"
+    },
+    {
+      "valor": "9%",
+      "texto": "ha cambiado a fondo puestos, talento y organización"
+    }
+  ],
+  "problema": "Un hotel da IA a recepción para ganar tiempo, pero el check-in sigue igual: los mismos pasos, el mismo papel y nadie mide las horas.",
+  "solucion": "Rediseñar el proceso antes de añadir IA: quitar pasos, conectarla al programa de reservas, decidir quién revisa y medir antes y después.",
+  "fuente": "Bain & Company, People & Organization Survey on AI · 16/12/2026"
+}
