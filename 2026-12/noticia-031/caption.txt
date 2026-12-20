@@ -1,0 +1,21 @@
+📡 KAIRO AI Informa · N.º 031
+
+Google acaba de relevar su modelo de IA principal. Gemini Helium sustituye a Gemini Hydrogen, que había salido hace poco más de un mes.
+
+Qué ha pasado: Google lanzó Helium el 18 de diciembre en su API, en la app de Gemini y en sus herramientas para empresas. Cuesta lo mismo por token que Hydrogen (1,50 $ por millón de tokens de entrada y 7,50 $ de salida), pero según Google, con el ajuste por defecto, da el mismo nivel que Hydrogen con más de un 40% menos de tokens de salida.
+
+Por qué importa: los modelos ya no duran años, duran semanas. Y cada cambio de modelo cambia cómo responde la IA, aunque la tarea sea la misma.
+
+Un ejemplo: una gestoría lee las facturas de sus clientes con IA y vuelca los datos a su programa de contabilidad. Sale un modelo nuevo. Si lo cambia sin probarlo, un campo puede empezar a salir con otro formato y nadie lo nota hasta el cierre del trimestre. Si no lo cambia nunca, puede quedarse pagando más por el mismo trabajo.
+
+Cómo se resuelve: tratar el modelo como una pieza que se cambia, no como el cimiento. En KAIRO preparamos un banco de casos reales seudonimizados (facturas, nóminas, contratos) con el resultado correcto. Cada modelo nuevo pasa esa prueba antes de entrar en producción, y medimos el acierto y el coste por documento. Si no mejora, se queda fuera.
+
+Ojo: las cifras de ahorro y rendimiento son de Google, medidas en sus propias pruebas. Lo que vale es lo que dé con tus documentos.
+
+Si tu proveedor de IA cambiara el modelo mañana, ¿cómo te enterarías de que algo ha dejado de funcionar?
+
+Fuente: Quartz y 9to5Google, 18/12/2026, a partir del anuncio oficial de Google.
+
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Automatizacion #Pymes #Gemini #TransformacionDigital

@@ -1,0 +1,14 @@
+{
+  "numero": "031",
+  "fecha": "21.12.2026",
+  "categoria": "Última hora · Modelos de IA",
+  "titular": "Google releva su modelo de IA <em>en un mes</em>",
+  "entradilla": "Gemini Helium sustituye a Hydrogen, lanzado hace poco más de un mes. Mismo precio por token, pero responde de otra forma.",
+  "datos": [
+    {"valor": "1 mes", "texto": "de vida tuvo Hydrogen como modelo principal antes del relevo"},
+    {"valor": "−40%", "texto": "tokens de salida con el ajuste por defecto, según Google"}
+  ],
+  "problema": "Una gestoría lee facturas con IA. Sale un modelo nuevo: si cambia sin probar, los datos pueden salir distintos; si no cambia, puede pagar de más.",
+  "solucion": "Un banco de casos reales seudonimizados: cada modelo nuevo pasa la prueba antes de entrar, y se mide coste y acierto por documento.",
+  "fuente": "Quartz y 9to5Google, 18/12/2026 · anuncio de Google"
+}
