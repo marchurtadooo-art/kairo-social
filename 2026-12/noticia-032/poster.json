@@ -1,0 +1,24 @@
+{
+  "numero": "032",
+  "fecha": "23.12.2026",
+  "categoria": "Empresa · Datos Eurostat",
+  "titular": "En la empresa, la IA escribe mucho y <em>automatiza poco</em>",
+  "hero": {
+    "valor": 33,
+    "sufijo": "%",
+    "texto": "de las empresas de la UE usa IA (20% en 2025)"
+  },
+  "datos": [
+    {
+      "valor": "64%",
+      "texto": "de las que la usan, la aplica a analizar textos"
+    },
+    {
+      "valor": "28%",
+      "texto": "la usa para automatizar procesos o decisiones"
+    }
+  ],
+  "problema": "Una gestoría redacta correos con IA, pero las facturas se siguen tecleando a mano en el programa contable.",
+  "solucion": "Elegir un proceso repetitivo, conectar la IA a los programas que ya usáis y revisar solo las excepciones.",
+  "fuente": "Eurostat, 15/12/2026 · Euronews, 19/12/2026"
+}
