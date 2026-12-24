@@ -1,0 +1,19 @@
+📡 KAIRO AI Informa · N.º 033
+
+Unas 25.000 enfermeras y enfermeros de Kaiser Permanente, en 22 centros de California, fueron convocados a 48 horas de huelga esta semana. El motivo no es el sueldo: es cómo se está metiendo la IA en su trabajo.
+
+Qué piden: protección por escrito de sus datos y los de los pacientes, no responder ellos si una herramienta de IA causa un daño, y poder dejar de usar la IA que consideren insegura. Kaiser responde que hace un «uso responsable» de la IA y que no sustituye el criterio clínico. Llevan negociando desde julio.
+
+Por qué importa fuera de un hospital: la IA no falla solo por la tecnología. Falla cuando el equipo que la tiene que usar no sabe cómo decide, no puede corregirla y no tiene claro quién responde.
+
+Un ejemplo cercano: un hotel estrena un programa de turnos con IA. Nadie explica con qué reglas reparte los días libres. Recepción desconfía, rehace el cuadrante a mano y la herramienta se queda en un gasto más. El problema no era el algoritmo, era cómo se implantó.
+
+Cómo lo hacemos en KAIRO: empezamos con un piloto pequeño y con el equipo dentro desde el primer día. Las reglas (descansos, convenio, preferencias) quedan por escrito y a la vista. La IA propone el cuadrante, una persona lo revisa y lo firma, y cualquier cambio queda registrado. Si algo no encaja, se corrige antes de ampliar.
+
+¿En tu empresa, quién decidiría hoy cómo se usa la IA… y quién respondería si se equivoca?
+
+Fuente: AP (vía ABC7), 22/12/2026, y FOX 11 Los Ángeles, 21/12/2026.
+
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Automatización #RRHH #Pymes #Mallorca

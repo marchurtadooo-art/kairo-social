@@ -1,0 +1,14 @@
+{
+  "numero": "033",
+  "fecha": "25.12.2026",
+  "categoria": "Última hora · IA y equipos",
+  "titular": "Miles de enfermeras, a la huelga <em>por la IA</em>",
+  "entradilla": "En Kaiser Permanente (California) piden por escrito poder rechazar la IA que vean insegura y no cargar con sus errores. La empresa dice que la IA no sustituye su criterio.",
+  "datos": [
+    {"valor": "25.000", "texto": "enfermeras y enfermeros convocados en 22 centros"},
+    {"valor": "48 h", "texto": "de huelga, del 21 al 23 de diciembre"}
+  ],
+  "problema": "Un hotel estrena turnos con IA sin explicar cómo decide. El equipo desconfía, rehace el cuadrante a mano y nadie sabe quién responde si falla.",
+  "solucion": "Piloto con el equipo desde el primer día: la IA propone, una persona decide y firma, y las reglas del cuadrante quedan por escrito.",
+  "fuente": "AP (vía ABC7) y FOX 11, 21–22/12/2026"
+}
