@@ -1,0 +1,21 @@
+📡 KAIRO AI Informa · N.º 034
+
+La IA ahorra tiempo… y crea trabajo nuevo: revisar lo que hace.
+
+La empresa Enhans ha publicado su informe «The State of Enterprise AI 2026», con una encuesta a 1.035 profesionales de Corea del Sur. El 85,6 % usa la IA a diario o en casi todo su trabajo. Pero de los 903 que dicen ahorrar tiempo, el 89,8 % ha sumado tareas nuevas o más frecuentes de revisión, corrección y búsqueda de errores.
+
+El dato que explica la diferencia: solo el 20 % de los usuarios frecuentes tiene la IA dentro de los procedimientos o sistemas de su departamento; dos de cada tres la usan por su cuenta o con trucos que se pasan entre compañeros. Y quienes la tienen en el proceso dicen ahorrar mucho tiempo con más frecuencia (55,2 % frente a 40,1 %).
+
+Por qué importa: usar la IA no es lo mismo que trabajar con ella. Si cada persona la usa a su manera, nadie sabe qué se ha comprobado y qué no, y la revisión acaba siendo total.
+
+El problema, en una empresa de aquí: una asesoría redacta escritos y respuestas a clientes con IA en minutos. Pero como no hay reglas, alguien repasa cada cifra, cada fecha y cada frase. El tiempo ganado se va en revisar, y el riesgo de que se escape un error sigue ahí.
+
+Cómo se resuelve: en KAIRO empezamos por un proceso concreto y metemos la IA dentro, conectada a los programas que ya usáis. Las comprobaciones que hoy hace una persona (que el NIF cuadra, que el importe coincide con la factura, que falta un dato) pasan a ser reglas automáticas, y el equipo revisa solo lo que no las supera. Probado primero en un piloto, con vuestros casos reales.
+
+¿Cuánto del tiempo que te ahorra la IA se te va después en repasar lo que ha hecho? ¿Y cuántas de esas comprobaciones podrían ser una regla?
+
+Fuente: Enhans, «The State of Enterprise AI 2026» (nota de prensa, 22/12/2026) y Seoul Economic Daily (24/12/2026). Encuesta voluntaria, no representativa a nivel nacional.
+
+🔗 Más en kairoai.es (enlace en la bio)
+
+#KAIROinforma #InteligenciaArtificial #Automatizacion #Productividad #Pymes #TransformacionDigital

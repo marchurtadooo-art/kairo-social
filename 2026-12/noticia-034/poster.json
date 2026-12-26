@@ -1,0 +1,23 @@
+{
+  "numero": "034",
+  "fecha": "27.12.2026",
+  "categoria": "Productividad · Estudio",
+  "titular": "La IA ahorra tiempo… y <em>crea trabajo de revisión</em>",
+  "hero": {
+    "valor": "89,8%",
+    "texto": "de quienes ahorran tiempo con IA revisan y corrigen más que antes"
+  },
+  "datos": [
+    {
+      "valor": "20%",
+      "texto": "de los usuarios frecuentes la tiene dentro de los procesos de su departamento"
+    },
+    {
+      "valor": "55% / 40%",
+      "texto": "ahorra mucho tiempo: con la IA en el proceso / con uso individual"
+    }
+  ],
+  "problema": "Una asesoría redacta escritos con IA en minutos, pero alguien repasa cada cifra y cada frase. El tiempo ganado se va en revisar.",
+  "solucion": "Meter la IA en el proceso, con reglas que validen datos y formatos, para que el equipo revise solo las excepciones.",
+  "fuente": "Enhans (1.035 profesionales, Corea del Sur), 22/12/2026 · Seoul Economic Daily, 24/12/2026"
+}
